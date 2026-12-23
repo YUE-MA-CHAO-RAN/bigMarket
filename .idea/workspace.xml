@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="276fa46e-5993-4cc8-9a1c-80b8be5f75ae" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-api/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-api/src/main/java/org/example/api/dto/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-api/src/main/java/org/example/api/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-api/src/main/java/org/example/api/response/Response.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/build.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/push.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/java/org/example/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/java/org/example/config/GuavaConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/java/org/example/config/ThreadPoolConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/java/org/example/config/ThreadPoolConfigProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/java/org/example/config/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/java/org/example/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/resources/application-prod.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/resources/application-test.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/resources/logback-spring.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/resources/mybatis/config/mybatis-config.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/main/resources/mybatis/mapper/frame_case_mapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-app/src/test/java/org/example/test/ApiTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/xxx/adapter/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/xxx/adapter/port/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/xxx/adapter/repository/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/xxx/model/aggregate/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/xxx/model/entity/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/xxx/model/valobj/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/xxx/service/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/yyy/adapter/repository/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/yyy/model/aggregate/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/yyy/model/entity/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/yyy/model/valobj/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-domain/src/main/java/org/example/domain/yyy/service/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-infrastructure/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-infrastructure/src/main/java/org/example/infrastructure/adapter/port/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-infrastructure/src/main/java/org/example/infrastructure/adapter/repository/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-infrastructure/src/main/java/org/example/infrastructure/dao/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-infrastructure/src/main/java/org/example/infrastructure/dao/po/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-infrastructure/src/main/java/org/example/infrastructure/gateway/dto/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-infrastructure/src/main/java/org/example/infrastructure/gateway/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-infrastructure/src/main/java/org/example/infrastructure/redis/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-trigger/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-trigger/src/main/java/org/example/trigger/http/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-trigger/src/main/java/org/example/trigger/job/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-trigger/src/main/java/org/example/trigger/listener/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-types/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-types/src/main/java/org/example/types/common/Constants.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-types/src/main/java/org/example/types/enums/ResponseCode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bigMarket-types/src/main/java/org/example/types/exception/AppException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/app/start.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/app/stop.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-app.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-environment-aliyun.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-environment.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/xfg-frame-archetype.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="3Nrx5bsuU9rEoYsi66ErNcNNiYg" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="bigMarket-app" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="276fa46e-5993-4cc8-9a1c-80b8be5f75ae" name="Changes" comment="" />
+      <created>1798018806197</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798018806197</updated>
+      <workItem from="1798018807247" duration="371000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
